@@ -1,0 +1,11 @@
+{
+  "device": {
+    "id": "A101",
+    "status": "active"
+  },
+  "time": "2024-01-01T10:00:00Z",
+  "metrics": {
+    "temp": 25,
+    "humidity": 60
+  }
+}

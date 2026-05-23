@@ -1,0 +1,7 @@
+{
+  "deviceID": "A101",
+  "timestamp": "2024-01-01T10:00:00Z",
+  "temperature": 25,
+  "humidity": 60,
+  "status": "active"
+}
